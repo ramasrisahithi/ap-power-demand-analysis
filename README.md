@@ -81,13 +81,15 @@
 - Replace observed weather with forecast weather.
 
 ## Repository structure
-
-```
 power_demand.ipynb               full analysis with written reasoning
 AP_Power_Demand_Dashboard.pbix   Power BI report
-outputs/                         CSV files used by the dashboard
+daily_results.csv                dashboard fact table
+forecast_test.csv                actual vs persistence vs model
+backtest.csv                     yearly MAE, 2019 to 2023
+anomaly_days.csv                 flagged forecast anomalies
+raw_vs_corrected_energy.csv      raw vs corrected audit
+raw_vs_corrected_peak.csv        raw vs corrected audit
 images/                          dashboard screenshots
-```
 
 ## How to run
 
