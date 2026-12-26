@@ -18,11 +18,10 @@
 
 ## Dashboard
 
-![Overview](images/page1_overview.png)
-![Forecast Accuracy](images/page2_forecast.png)
-![Weather and Data Quality](images/page3_weather_quality.png)
-![Insights and Recommendations](images/page4_insights.png)
-
+![Overview](images/page1_overview.png.png)
+![Forecast Accuracy](images/page2_forecast.png.png)
+![Weather and Data Quality](images/page3_weather_quality.png.png)
+![Insights and Recommendations](images/page4_insights.png.png)
 ## Key results
 
 | Metric | Value |
